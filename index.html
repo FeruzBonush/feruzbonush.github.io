@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Azizabonu Tashpulatova | Data Scientist</title>
+<meta name="description" content="Portfolio of Azizabonu Tashpulatova, an aspiring junior to mid-level data scientist with an MSc in AI Strategy in Business.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Young+Serif&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFF3EA;--glass:rgba(255,255,255,.62);--text:#2E1A2B;--muted:#6A5266;--accent:#C2255C;--on-accent:#fff;--gold:#F2A93B;--coral:#E0522D;--line:rgba(194,37,92,.16);--chip:rgba(194,37,92,.09);--glow:rgba(194,37,92,.38);--spot:rgba(244,115,59,.18);--b1:rgba(244,115,59,.28);--b2:rgba(194,37,92,.18);--b3:rgba(242,169,59,.26);color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#1B0F1C;--glass:rgba(52,30,52,.55);--text:#F8E9E1;--muted:#CDB3C3;--accent:#F58AAE;--on-accent:#1B0F1C;--gold:#F6BE5E;--coral:#FF9A6B;--line:rgba(245,138,174,.22);--chip:rgba(245,138,174,.12);--glow:rgba(245,138,174,.3);--spot:rgba(245,138,174,.16);--b1:rgba(255,154,107,.16);--b2:rgba(245,138,174,.14);--b3:rgba(246,190,94,.1);color-scheme:dark}}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.65 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:-10%;z-index:-1;pointer-events:none;background:radial-gradient(40vw 40vw at 12% 8%,var(--b1),transparent 70%),radial-gradient(38vw 38vw at 90% 20%,var(--b2),transparent 70%),radial-gradient(45vw 45vw at 70% 95%,var(--b3),transparent 70%);animation:drift 20s ease-in-out infinite alternate}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+a.ul{text-decoration:none;font-weight:600;background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repeat;transition:background-size .3s;padding-bottom:2px}
+a.ul:hover,a.ul:focus-visible{background-size:100% 2px}
+h1,h2,h3{font-family:"Young Serif",Georgia,"Times New Roman",serif;font-weight:400;line-height:1.15;margin:0}
+h1{font-size:clamp(2.4rem,8vw,4.4rem);letter-spacing:-.01em;background:linear-gradient(120deg,var(--accent),var(--coral));-webkit-background-clip:text;background-clip:text;color:transparent;width:fit-content}
+h2{font-size:clamp(1.5rem,4vw,1.9rem);margin-bottom:1rem}
+h3{font-size:1.25rem;margin-bottom:.3rem}
+p{margin:0 0 1rem;max-width:62ch}
+.wrap{max-width:1080px;margin:0 auto;padding:1.25rem}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
+.tile{position:relative;overflow:hidden;background:var(--glass);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:24px;padding:1.6rem;grid-column:span 2;animation:up .6s backwards;transition:transform .3s,box-shadow .3s,border-color .3s}
+.tile::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),var(--spot),transparent 60%)}
+.tile>*{position:relative}
+.s1{grid-column:span 1}.s3{grid-column:span 3}.s4{grid-column:span 4}
+.hero{display:flex;flex-direction:column;justify-content:space-between;gap:1.5rem}
+.tag{font-size:clamp(1.1rem,3vw,1.35rem);color:var(--muted);max-width:30ch;margin:1.1rem 0 1.5rem}
+.btns{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.7rem 1.3rem;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--accent);transition:transform .25s,box-shadow .25s,background-color .25s,color .25s}
+.btn.fill{color:#fff;border-color:transparent;background:linear-gradient(120deg,#B81F58,#CC3E2B,#B81F58) 0 0/200% 100%;transition:transform .25s,box-shadow .25s,background-position .5s}
+.facts{list-style:none;margin:0;padding:0;display:grid;gap:.8rem}
+.facts li{display:flex;gap:.6rem;align-items:baseline}
+.dot{flex:none;width:.7rem;height:.7rem;border-radius:50%;background:var(--gold)}
+.dot.live{animation:pulse 2s infinite}
+.lead{font-size:1.15rem}
+.small{font-size:.95rem;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin:0 0 1.1rem;padding:0;list-style:none}
+.chips li{background:var(--chip);padding:.4rem .9rem;border-radius:999px;font-weight:500;transition:transform .2s,background-color .2s,color .2s}
+.chips.big li{font-size:1.05rem;padding:.55rem 1.1rem}
+.chips.tools li{background:none;border:1px solid var(--line);font-size:.92rem;color:var(--muted)}
+.badge{display:inline-block;font-size:.85rem;font-weight:600;background:var(--gold);color:#2E1A2B;padding:.15rem .7rem;border-radius:999px;margin-bottom:.7rem}
+.wip{border:2px dashed var(--accent)}
+.tile ul.pts{margin:.6rem 0 1rem;padding-left:1.1rem}
+.tile ul.pts li{margin-bottom:.35rem}
+.certs{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.certs strong{font-family:"Young Serif",Georgia,serif;font-weight:400;font-size:1.15rem;display:block}
+.contact{background:linear-gradient(135deg,#9E1B52,#C8402E);border-color:transparent;color:#fff}
+.contact a{color:#fff}
+.contact::before{background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,.2),transparent 60%)}
+.contact .mail{font-family:"Young Serif",Georgia,serif;font-weight:400;font-size:clamp(1.25rem,4.5vw,1.8rem);word-break:break-word}
+.links{display:flex;gap:1.4rem;flex-wrap:wrap;margin-top:1.1rem}
+footer{padding:1.5rem .25rem 2.5rem;color:var(--muted);font-size:.9rem}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+@keyframes drift{to{transform:translate3d(-3%,3%,0) scale(1.06)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(242,169,59,.6)}100%{box-shadow:0 0 0 .7rem rgba(242,169,59,0)}}
+@media(hover:hover),(any-hover:hover){
+ .tile:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:0 24px 48px -22px var(--glow)}
+ .tile:hover::before{opacity:1}
+ .btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px var(--glow)}
+ .btn:not(.fill):hover{background:var(--accent);color:var(--on-accent)}
+ .btn.fill:hover{background-position:100% 0}
+ .chips li:hover{transform:translateY(-2px);background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.s3,.s4{grid-column:span 2}.s2{grid-column:span 1}.s1{grid-column:span 2}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.tile,.s1,.s2,.s3,.s4{grid-column:span 1}}
+@media(prefers-reduced-motion:reduce){.tile,body::before,.dot.live{animation:none}.tile,.btn,.chips li{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<div class="grid">
+<section class="tile s3 hero" style="animation-delay:0ms">
+<div><h1>Azizabonu Tashpulatova</h1><p class="tag">Data scientist in the making, with a background in AI, business and databases.</p>
+<div class="btns"><a class="btn fill" href="mailto:azizabonut@icloud.com">Email me</a>
+<a class="btn" href="https://github.com/FeruzBonush" target="_blank" rel="noopener">See my GitHub</a><a class="btn" href="https://www.linkedin.com/in/azizabonu-tashpulatova-3b9130277" target="_blank" rel="noopener">LinkedIn</a></div></div></section>
+<section class="tile s1 " style="animation-delay:70ms"><h2>At a glance</h2><ul class="facts">
+<li><span class="dot live"></span>Open to junior and mid-level data scientist roles</li>
+<li><span class="dot"></span>London, United Kingdom</li>
+<li><span class="dot"></span>Uzbek (native), English and Russian (professional)</li></ul></section>
+<section class="tile s2 " style="animation-delay:140ms"><h2>About me</h2><p class="lead">Hi, I’m Azizabonu. In 2024 I graduated with a master’s degree in AI Strategy in Business from Brunel University London. Before that, I studied Computer Science and Information Engineering at Inha University in Tashkent.</p><p class="">Studying gave me the theory. Projects gave me the practice: I’ve applied what I learned across different projects, and I’ve kept growing through courses on Coursera and IBM.</p><p class="">Now I’m ready to begin my career as a junior or mid-level data scientist, and I’d love to join a team where I can turn data into something people can act on.</p></section>
+<section class="tile s2 " style="animation-delay:210ms"><h2>What I work with</h2><ul class="chips big"><li>Python</li><li>R</li><li>SQL &amp; NoSQL</li><li>Math &amp; Statistics</li><li>Machine Learning &amp; AI</li><li>NLP</li><li>Data Visualisation</li></ul><p class="small">Day-to-day tools</p><ul class="chips tools"><li>Pandas</li><li>NumPy</li><li>Power BI</li><li>Excel</li><li>PostgreSQL</li><li>Git</li></ul></section>
+<section class="tile s2 wip" style="animation-delay:280ms"><span class="badge">In progress</span><h3>Data science projects</h3><p class="small">I’m building my data science projects right now. They’ll appear on my GitHub as they’re finished.</p><a class="ul" href="https://github.com/FeruzBonush" target="_blank" rel="noopener">View on GitHub</a></section>
+<section class="tile s2 " style="animation-delay:350ms"><span class="badge">Academic project</span><h3>Data Analytics Project</h3><ul class="pts"><li>Designed relational database structures for business reporting.</li><li>Wrote advanced SQL queries for business analysis.</li><li>Turned structured data into clear insights with Python and SQL.</li></ul></section>
+<section class="tile s2 " style="animation-delay:420ms"><h3>MSc, AI Strategy in Business</h3><p class="small">Brunel University London, 2023 to 2024</p><p>Artificial Intelligence, Data Analytics, Business Intelligence, Machine Learning Fundamentals.</p></section>
+<section class="tile s2 " style="animation-delay:490ms"><h3>BSc, Computer Science and Information Engineering</h3><p class="small">Inha University in Tashkent, 2018 to 2024</p><p>Database Systems, SQL Programming, Data Structures and Algorithms.</p></section>
+<section class="tile s2 " style="animation-delay:560ms"><h2>Certificates</h2><ul class="certs"><li><strong>Coursera</strong><span class="small">Python for Data Science &amp; AI: Hands-On Development</span> <a class="ul" href="https://coursera.org/share/561c34d30152bb4cd507887801a941dc" target="_blank" rel="noopener">Verify</a></li><li><strong>Coursera</strong><span class="small">Excel for Data Analysis: Essential Skills &amp; Techniques</span> <a class="ul" href="https://coursera.org/share/cc0ad0a89ea16be22bd55b328e6a2902" target="_blank" rel="noopener">Verify</a></li><li><strong>Coursera</strong><span class="small">Data Analytics Foundations: Turn Data into Insights</span> <a class="ul" href="https://coursera.org/share/acb881e0e770ba4479af140792964f0e" target="_blank" rel="noopener">Verify</a></li><li><strong>Coursera</strong><span class="small">Data Science Foundations: Tools, Careers &amp; Real-World Applications</span> <a class="ul" href="https://coursera.org/share/32173a53ea32fdbb2c80272e83cdb98c" target="_blank" rel="noopener">Verify</a></li></ul></section>
+<section class="tile s2 contact" style="animation-delay:630ms"><h2>Let’s talk</h2>
+<p>I’m looking for a junior or mid-level data scientist role. The quickest way to reach me is email.</p>
+<a class="mail ul" href="mailto:azizabonut@icloud.com">azizabonut@icloud.com</a>
+<div class="links"><a class="ul" href="https://www.linkedin.com/in/azizabonu-tashpulatova-3b9130277" target="_blank" rel="noopener">LinkedIn</a><a class="ul" href="https://github.com/FeruzBonush" target="_blank" rel="noopener">GitHub</a></div></section>
+</div>
+<footer>© 2026 Azizabonu Tashpulatova</footer>
+</main>
+<script>document.querySelectorAll('.tile').forEach(function(t){t.addEventListener('pointermove',function(ev){var r=t.getBoundingClientRect();t.style.setProperty('--mx',(ev.clientX-r.left)+'px');t.style.setProperty('--my',(ev.clientY-r.top)+'px')})})</script>
+</body>
+</html>
