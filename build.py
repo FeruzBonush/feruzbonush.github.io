@@ -1,5 +1,3 @@
-"""Builds the portfolio as one static page.   Usage:  python build.py   ->  index.html
-Only the Python standard library is needed."""
 from datetime import date
 from html import escape as e
 from pathlib import Path
